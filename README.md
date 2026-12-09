@@ -34,14 +34,6 @@
 
 <br/>
 
-<h3 align="left">📊 GitHub Stats</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanket77448&show_icons=true&theme=tokyonight&hide_border=true" alt="Sanket's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanket77448&theme=tokyonight&hide_border=true" alt="Sanket's GitHub streak" />
-</p>
-
-<br/>
-
 <h3 align="left">🤝 Connect with me</h3>
 <p align="left">
   <a href="https://linkedin.com/in/sanketmatholiya" target="_blank">
